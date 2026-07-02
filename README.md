@@ -1,0 +1,2 @@
+# Smile
+Everybody deserves happiness 
